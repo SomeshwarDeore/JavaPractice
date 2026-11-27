@@ -1,4 +1,4 @@
-class Student{
+class Classroom{
     String name;
     int age;
 
@@ -9,7 +9,7 @@ class Student{
 }
 public class Method {
     public static void main(String[] args){
-        Contructor s1=new Contructor();
+        Classroom s1=new Classroom();
         s1.name="Someshwar";
         s1.age=18;
         s1.info();
