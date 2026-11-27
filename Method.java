@@ -9,7 +9,7 @@ class Student{
 }
 public class Method {
     public static void main(String[] args){
-        Student s1=new Student();
+        Contructor s1=new Contructor();
         s1.name="Someshwar";
         s1.age=18;
         s1.info();
