@@ -1,9 +1,10 @@
 class Animal{
-    public void sound(){
+    public void sound(){ 
         System.out.println("Animal barks");
     }
 }
 class dog extends Animal{
+    @Override
     public void sound(){
         System.out.println("DOG barks");
     }
